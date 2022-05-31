@@ -15,6 +15,3 @@
 [Пример ресурса](https://choco.com/us/)
 
 [Файл с ссылками](https://docs.google.com/spreadsheets/d/1-ipq7dqbCaHvBGE-IfuJzMbwbBdaYHIZZ5TolqYCsp0/edit)
-
-
-## ПРАВИЛА КОМАНДНОЙ РАБОТЫ:
