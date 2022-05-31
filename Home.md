@@ -1,6 +1,6 @@
 # WebTeam_Project wiki!
 
-ПОЛЕЗНЫЕ ССЫЛКИ:
+## ПОЛЕЗНЫЕ ССЫЛКИ:
 
 [ТЗ к проекту](https://docs.google.com/document/d/1B1a4bTSJILYGeJ6iyY0uXVOe9Q5GXMN6rbHahQ7c5JM/edit) 
 
@@ -15,3 +15,6 @@
 [Пример ресурса](https://choco.com/us/)
 
 [Файл с ссылками](https://docs.google.com/spreadsheets/d/1-ipq7dqbCaHvBGE-IfuJzMbwbBdaYHIZZ5TolqYCsp0/edit)
+
+
+## ПРАВИЛА КОМАНДНОЙ РАБОТЫ:
