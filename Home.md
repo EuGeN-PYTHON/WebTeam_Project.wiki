@@ -15,3 +15,5 @@
 [Пример ресурса](https://choco.com/us/)
 
 [Файл с ссылками](https://docs.google.com/spreadsheets/d/1-ipq7dqbCaHvBGE-IfuJzMbwbBdaYHIZZ5TolqYCsp0/edit)
+
+[Верстка(Figma)](https://www.figma.com/file/HRFAXN9WzifzlhqbacLVBi/WT?node-id=1%3A278)
